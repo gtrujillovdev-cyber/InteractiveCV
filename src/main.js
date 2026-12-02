@@ -60,20 +60,20 @@ const profiles = {
         softSkills: realSoftSkills,
         techStack: [
             {
-                title: "Backend & APIs Python",
-                desc: "Python, FastAPI, Flask, Uvicorn, Pydantic, WebSockets, SQLite, Redis."
+                title: "Lenguajes",
+                desc: "Python, SQL, Bash, JavaScript."
             },
             {
-                title: "IA & Automatización",
-                desc: "Google Gemini API (google-genai), Playwright, python-telegram-bot, BeautifulSoup4, curl_cffi."
+                title: "Backend & APIs",
+                desc: "FastAPI, Flask, REST APIs, SQLite, Redis."
             },
             {
-                title: "Multimedia & Datos",
-                desc: "FFmpeg, Pandas, NumPy, PyArrow, Pillow, pypdf."
+                title: "IA, Automatización & QA",
+                desc: "Google Gemini API, Playwright, Pytest, Telegram Bots."
             },
             {
-                title: "Testing & CI/CD",
-                desc: "Pytest, GitHub Actions, Docker, Git."
+                title: "Sistemas & CI/CD",
+                desc: "Linux, Docker, Git, GitHub Actions."
             }
         ],
         projects: [
@@ -122,19 +122,19 @@ const profiles = {
         techStack: [
             {
                 title: "Sistemas & Redes",
-                desc: "Linux CLI, redes TCP/IP, Zeroconf, ADB, WebSockets, soporte Help Desk."
+                desc: "Linux, redes TCP/IP, WebSockets, soporte técnico / Help Desk."
             },
             {
                 title: "Contenedores & CI/CD",
-                desc: "Docker, Docker Compose, GitHub Actions, despliegue automatizado."
+                desc: "Docker, Git, GitHub Actions (CI/CD), despliegue automatizado."
             },
             {
-                title: "Telemetría & Scripting",
-                desc: "Python, Bash, psutil, FastAPI, manejo de señales POSIX (SIGTERM/SIGINT)."
+                title: "Scripting & Backend",
+                desc: "Python, Bash, FastAPI, monitorización de procesos POSIX."
             },
             {
                 title: "Calidad & Control",
-                desc: "Pytest, logs estructurados JSONL, Git."
+                desc: "Pytest, logs estructurados JSONL, revisión automatizada."
             }
         ],
         projects: [
@@ -183,7 +183,7 @@ const profiles = {
         techStack: [
             {
                 title: "Ecosistema Apple (iOS/macOS)",
-                desc: "Swift, SwiftUI, SwiftData, integración con Siri y Atajos (Shortcuts)."
+                desc: "Swift, SwiftUI, SwiftData, integración con Siri y Atajos."
             },
             {
                 title: "Testing & QA",
@@ -191,11 +191,11 @@ const profiles = {
             },
             {
                 title: "Multiplataforma & Web",
-                desc: "Java, JavaScript, Vite, Tailwind CSS, Chart.js, SQL."
+                desc: "Java, JavaScript, HTML/CSS, Tailwind CSS, Vite, SQL."
             },
             {
-                title: "Automatización & Git",
-                desc: "Python, FastAPI, GitHub Actions (CI/CD), Git."
+                title: "Backend & CI/CD",
+                desc: "Python, FastAPI, Git, GitHub Actions (CI/CD)."
             }
         ],
         projects: [
