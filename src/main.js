@@ -55,25 +55,25 @@ const realSoftSkills = [
 
 const profiles = {
     ai: {
-        title: "Desarrollador Python & Automatización IA | FastAPI · Playwright · Gemini",
-        summary: "Técnico Superior en DAM especializado en desarrollo backend con Python, automatización de procesos con Playwright y integración de modelos de lenguaje mediante la API de Gemini. He diseñado y desplegado en producción pipelines de publicación, motores de análisis ATS y sistemas de control con aprobación humana vía Telegram, con énfasis en robustez, persistencia atómica y cobertura de pruebas con Pytest.",
+        title: "Desarrollador Python & Orquestación de Agentes IA | MCP · LLMs · FastAPI",
+        summary: "Técnico Superior en DAM especializado en desarrollo backend con Python, automatización con Playwright, servidores MCP (Model Context Protocol) y orquestación de agentes IA con modelos cloud (Gemini, OpenAI, Claude) y locales (Ollama / GGUF con cuantización y ajuste). He desplegado pipelines en producción con aprobación Human-in-the-Loop y cobertura de pruebas con Pytest.",
         softSkills: realSoftSkills,
         techStack: [
             {
                 title: "Lenguajes",
-                desc: "Python, SQL, Bash, JavaScript."
+                desc: "Python, Java, Swift, JavaScript, SQL, Bash."
             },
             {
-                title: "Backend & APIs",
-                desc: "FastAPI, Flask, REST APIs, SQLite, Redis."
+                title: "IA, Agentes & LLMs",
+                desc: "Orquestación de Agentes IA, MCP (Model Context Protocol), Ollama / GGUF (cuantización y ajuste de modelos locales), APIs Gemini / OpenAI / Claude."
             },
             {
-                title: "IA, Automatización & QA",
-                desc: "Google Gemini API, Playwright, Pytest, Telegram Bots."
+                title: "Backend, Datos & QA",
+                desc: "FastAPI, Flask, REST APIs, MySQL, SQLite, Redis, Playwright, Pytest."
             },
             {
                 title: "Sistemas & CI/CD",
-                desc: "Linux, Docker, Git, GitHub Actions."
+                desc: "Linux, Docker, Nginx, Git, GitHub Actions."
             }
         ],
         projects: [
@@ -122,7 +122,7 @@ const profiles = {
         techStack: [
             {
                 title: "Sistemas & Redes",
-                desc: "Linux, redes TCP/IP, WebSockets, soporte técnico / Help Desk."
+                desc: "Linux, Nginx, redes TCP/IP, Tailscale VPN, soporte técnico / Help Desk."
             },
             {
                 title: "Contenedores & CI/CD",
