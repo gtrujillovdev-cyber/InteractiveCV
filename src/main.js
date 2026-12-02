@@ -112,7 +112,7 @@ const profiles = {
             labels: ['Python/FastAPI', 'Playwright', 'Gemini APIs', 'Docker/CI', 'Pytest/QA', 'Sistemas'],
             data: [88, 82, 74, 70, 78, 65]
         },
-        pdf: "./GTVCV_2027_ATS.pdf"
+        pdf: "./GTVCV_2027.pdf"
     },
     sys: {
         title: "Sistemas Linux, Redes & DevOps Junior | Docker · FastAPI · Bash",
@@ -173,7 +173,7 @@ const profiles = {
             labels: ['Linux CLI', 'Docker/Compose', 'Redes/Sockets', 'FastAPI/Python', 'CI/CD', 'Rigor Técnico'],
             data: [85, 80, 68, 76, 72, 92]
         },
-        pdf: "./GTVCV_2027_ATS.pdf"
+        pdf: "./GTVCV_2027.pdf"
     },
     ios: {
         title: "Desarrollador Multiplataforma DAM & QA | Swift · SwiftUI · XCTest",
@@ -233,7 +233,7 @@ const profiles = {
             labels: ['Swift/SwiftUI', 'XCTest/XCUITest', 'Playwright/Pytest', 'Web (Vite/JS)', 'Java/SQL', 'CI/CD'],
             data: [80, 76, 84, 70, 65, 72]
         },
-        pdf: "./GTVCV_2027_ATS.pdf"
+        pdf: "./GTVCV_2027.pdf"
     }
 };
 
