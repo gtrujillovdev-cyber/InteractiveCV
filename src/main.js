@@ -234,6 +234,66 @@ const profiles = {
             data: [80, 76, 84, 70, 65, 72]
         },
         pdf: "./GTVCV_2027.pdf"
+    },
+    java: {
+        title: "Desarrollador Java, Angular & TypeScript | Oracle SQL · APIs REST",
+        summary: "Técnico Superior en DAM con sólida formación en programación orientada a objetos con Java, bases de datos relacionales (Oracle SQL, PL/SQL, MySQL) y desarrollo frontend con Angular y TypeScript. Combino esta base empresarial con automatización, integración de APIs REST y flujos CI/CD con Docker y GitHub Actions.",
+        softSkills: realSoftSkills,
+        techStack: [
+            {
+                title: "Backend Java",
+                desc: "Java, POO, JDBC, APIs REST, arquitectura por capas."
+            },
+            {
+                title: "Frontend Moderno",
+                desc: "Angular, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS."
+            },
+            {
+                title: "Bases de Datos",
+                desc: "Oracle Database (SQL / PL/SQL), MySQL, SQLite, modelado relacional."
+            },
+            {
+                title: "Calidad & DevOps",
+                desc: "Git, GitHub Actions (CI/CD), Docker, Pytest, pruebas automatizadas."
+            }
+        ],
+        projects: [
+            {
+                title: "Aglaya_MC — eCommerce en Producción",
+                desc: "Plataforma web en producción con <b>MySQL, PHP y Nginx</b>, panel PWA para gestión de catálogo y sincronización automatizada.",
+                badges: ["MYSQL", "NGINX", "REST API", "PWA"],
+                percentage: 95
+            },
+            {
+                title: "InteractiveCV — Frontend SPA & CI/CD",
+                url: "https://github.com/gtrujillovdev-cyber/InteractiveCV",
+                desc: "Aplicación web con filtrado dinámico de perfiles técnicos, componentes reactivos, <b>Tailwind CSS</b> y despliegue automático en <b>GitHub Actions</b>.",
+                badges: ["TYPESCRIPT/JS", "VITE", "TAILWIND", "CI/CD"],
+                percentage: 90
+            },
+            {
+                title: "DevOps (system-monitor-cli) — API & Contenedores",
+                url: "https://github.com/gtrujillovdev-cyber/DevOps",
+                desc: "Servicio backend con API REST, telemetría estructurada en JSONL y orquestación mediante <b>Docker Compose</b> en entornos Linux.",
+                badges: ["DOCKER", "REST API", "LINUX", "JSONL"],
+                percentage: 92
+            },
+            {
+                title: "JobSeeker — Automatización & QA",
+                url: "https://github.com/gtrujillovdev-cyber/JobSeeker",
+                desc: "Motor de análisis ATS y flujos automatizados con batería de <b>81 tests unitarios</b> y control de calidad continuo.",
+                badges: ["QA", "PYTEST", "PLAYWRIGHT", "AUTOMATION"],
+                percentage: 94
+            }
+        ],
+        experience: realExperience,
+        education: realEducation,
+        certifications: realCertifications,
+        radar: {
+            labels: ['Java / POO', 'Angular / TS', 'Oracle / SQL', 'APIs REST', 'Docker / CI', 'Testing / QA'],
+            data: [76, 72, 78, 80, 74, 78]
+        },
+        pdf: "./GTVCV_2027.pdf"
     }
 };
 
@@ -254,6 +314,7 @@ const downloadCV = document.getElementById("downloadCV");
 const btnProfileIOS = document.getElementById("btnProfileIOS");
 const btnProfileSys = document.getElementById("btnProfileSys");
 const btnProfileAI = document.getElementById("btnProfileAI");
+const btnProfileJava = document.getElementById("btnProfileJava");
 
 const themeToggle = document.getElementById("themeToggle");
 const themeLabel = document.getElementById("themeLabel");
@@ -452,7 +513,8 @@ function switchProfile(profile) {
     const profileButtons = [
         { id: "ios", element: btnProfileIOS },
         { id: "sys", element: btnProfileSys },
-        { id: "ai", element: btnProfileAI }
+        { id: "ai", element: btnProfileAI },
+        { id: "java", element: btnProfileJava }
     ];
     
     profileButtons.forEach(btn => {
@@ -469,6 +531,7 @@ function switchProfile(profile) {
 btnProfileIOS.addEventListener("click", () => switchProfile("ios"));
 btnProfileSys.addEventListener("click", () => switchProfile("sys"));
 btnProfileAI.addEventListener("click", () => switchProfile("ai"));
+btnProfileJava.addEventListener("click", () => switchProfile("java"));
 
 // --- INICIALIZACIÓN ---
 window.addEventListener('DOMContentLoaded', () => {
