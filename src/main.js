@@ -319,22 +319,48 @@ const btnProfileJava = document.getElementById("btnProfileJava");
 const themeToggle = document.getElementById("themeToggle");
 const themeLabel = document.getElementById("themeLabel");
 
-// --- GESTIÓN DE TEMA CLARO / OSCURO ---
+// --- GESTIÓN DE TEMA AUTOMÁTICO (SISTEMA) / CLARO / OSCURO ---
+const systemDarkQuery = window.matchMedia('(prefers-color-scheme: dark)');
 const isDarkMode = () => document.documentElement.classList.contains('dark');
 
 const getRadarColors = () => isDarkMode() ?
     { bg: 'rgba(129, 140, 248, 0.15)', border: '#818cf8', grid: '#334155', text: '#94a3b8' } :
     { bg: 'rgba(79, 70, 229, 0.1)', border: '#4f46e5', grid: '#e2e8f0', text: '#64748b' };
 
+function applyThemeFromPreference() {
+    const saved = localStorage.getItem('theme');
+    const shouldBeDark = saved === 'dark' || (!saved && systemDarkQuery.matches);
+    document.documentElement.classList.toggle('dark', shouldBeDark);
+    updateThemeUI();
+}
+
 function updateThemeUI() {
+    const saved = localStorage.getItem('theme');
     const dark = isDarkMode();
-    themeLabel.innerText = dark ? 'DARK' : 'LIGHT';
+    if (!saved) {
+        themeLabel.innerText = dark ? 'AUTO (DARK)' : 'AUTO (LIGHT)';
+    } else {
+        themeLabel.innerText = dark ? 'DARK' : 'LIGHT';
+    }
     renderRadarChart();
 }
 
 themeToggle.addEventListener('click', () => {
-    document.documentElement.classList.toggle('dark');
-    updateThemeUI();
+    const saved = localStorage.getItem('theme');
+    if (!saved) {
+        localStorage.setItem('theme', isDarkMode() ? 'light' : 'dark');
+    } else if ((saved === 'dark' && systemDarkQuery.matches) || (saved === 'light' && !systemDarkQuery.matches)) {
+        localStorage.setItem('theme', saved === 'dark' ? 'light' : 'dark');
+    } else {
+        localStorage.removeItem('theme');
+    }
+    applyThemeFromPreference();
+});
+
+systemDarkQuery.addEventListener('change', () => {
+    if (!localStorage.getItem('theme')) {
+        applyThemeFromPreference();
+    }
 });
 
 // --- RENDERIZADO DEL GRÁFICO DE RADAR ---
