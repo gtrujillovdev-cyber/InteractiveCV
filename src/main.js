@@ -112,7 +112,7 @@ const profiles = {
             labels: ['Python/FastAPI', 'Playwright', 'Gemini APIs', 'Docker/CI', 'Pytest/QA', 'Sistemas'],
             data: [88, 82, 74, 70, 78, 65]
         },
-        pdf: "./GTVCV_2027.pdf"
+        pdf: "./GTVCV_2027_AI.pdf"
     },
     sys: {
         title: "Sistemas Linux, Redes & DevOps Junior | Docker · FastAPI · Bash",
