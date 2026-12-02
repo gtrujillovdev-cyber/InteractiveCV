@@ -56,7 +56,13 @@ const realSoftSkills = [
 const profiles = {
     ai: {
         title: "Desarrollador Python & Orquestación de Agentes IA | MCP · LLMs · FastAPI",
-        summary: "Técnico Superior en DAM especializado en desarrollo backend con Python, automatización con Playwright, servidores MCP (Model Context Protocol) y orquestación de agentes IA con modelos cloud (Gemini, OpenAI, Claude) y locales (Ollama / GGUF con cuantización y ajuste). He desplegado pipelines en producción con aprobación Human-in-the-Loop y cobertura de pruebas con Pytest.",
+        summary: `
+            <p>Técnico Superior en <b>DAM</b> especializado en backend con Python, servidores <b>MCP (Model Context Protocol)</b> y orquestación de agentes IA.</p>
+            <ul class="space-y-1.5 text-xs">
+                <li class="flex items-start gap-2"><span class="text-indigo-500 mt-0.5">▸</span><span><b>Modelos Cloud &amp; Locales:</b> integración de Gemini, OpenAI y Claude junto a LLMs locales (Ollama / GGUF) con cuantización y ajuste.</span></li>
+                <li class="flex items-start gap-2"><span class="text-indigo-500 mt-0.5">▸</span><span><b>Producción &amp; QA:</b> automatización con Playwright, flujos <i>Human-in-the-Loop</i> y cobertura de pruebas con Pytest.</span></li>
+            </ul>
+        `,
         softSkills: realSoftSkills,
         techStack: [
             {
@@ -116,7 +122,13 @@ const profiles = {
     },
     sys: {
         title: "Sistemas Linux, Redes & DevOps Junior | Docker · FastAPI · Bash",
-        summary: "Técnico Superior en DAM con sólida base en administración de sistemas Unix/Linux, contenedores Docker y automatización de servicios con Python y Bash. Cinco años como responsable técnico en el Ejército de Tierra han forjado una disciplina operativa que aplico en la gestión de infraestructuras, observabilidad con FastAPI y psutil, y pipelines CI/CD con GitHub Actions.",
+        summary: `
+            <p>Técnico Superior en <b>DAM</b> con sólida base en administración Unix/Linux, contenedores Docker y automatización con Python y Bash.</p>
+            <ul class="space-y-1.5 text-xs">
+                <li class="flex items-start gap-2"><span class="text-indigo-500 mt-0.5">▸</span><span><b>Infraestructura:</b> despliegue con Docker, Nginx, redes TCP/IP y malla privada Tailscale VPN.</span></li>
+                <li class="flex items-start gap-2"><span class="text-indigo-500 mt-0.5">▸</span><span><b>Disciplina Operativa:</b> cinco años como responsable técnico en el Ejército de Tierra aplicados a observabilidad y CI/CD.</span></li>
+            </ul>
+        `,
         softSkills: realSoftSkills,
         techStack: [
             {
@@ -177,7 +189,13 @@ const profiles = {
     },
     ios: {
         title: "Desarrollador Multiplataforma DAM & QA | Swift · SwiftUI · XCTest",
-        summary: "Técnico Superior en DAM con formación en desarrollo multiplataforma y orientación hacia la calidad del software. He desarrollado aplicaciones iOS nativas con Swift, SwiftUI y SwiftData, implementado pruebas unitarias y de interfaz con XCTest y XCUITest, y automatizado flujos con Playwright y Pytest. Combino visión de producto con rigor técnico en testing y CI/CD con GitHub Actions.",
+        summary: `
+            <p>Técnico Superior en <b>DAM</b> orientado al desarrollo multiplataforma nativo y la calidad del software.</p>
+            <ul class="space-y-1.5 text-xs">
+                <li class="flex items-start gap-2"><span class="text-indigo-500 mt-0.5">▸</span><span><b>Ecosistema Apple:</b> apps iOS nativas con Swift, SwiftUI y SwiftData.</span></li>
+                <li class="flex items-start gap-2"><span class="text-indigo-500 mt-0.5">▸</span><span><b>Testing &amp; CI/CD:</b> pruebas unitarias y UI con XCTest, XCUITest, Pytest y Playwright integradas en GitHub Actions.</span></li>
+            </ul>
+        `,
         softSkills: realSoftSkills,
         techStack: [
             {
@@ -237,7 +255,13 @@ const profiles = {
     },
     java: {
         title: "Desarrollador Java, Angular & TypeScript | Oracle SQL · APIs REST",
-        summary: "Técnico Superior en DAM con sólida formación en programación orientada a objetos con Java, bases de datos relacionales (Oracle SQL, PL/SQL, MySQL) y desarrollo frontend con Angular y TypeScript. Combino esta base empresarial con automatización, integración de APIs REST y flujos CI/CD con Docker y GitHub Actions.",
+        summary: `
+            <p>Técnico Superior en <b>DAM</b> con base en programación orientada a objetos con Java, bases de datos relacionales y frontend moderno.</p>
+            <ul class="space-y-1.5 text-xs">
+                <li class="flex items-start gap-2"><span class="text-indigo-500 mt-0.5">▸</span><span><b>Backend &amp; Datos:</b> Java, APIs REST, Oracle Database (SQL / PL/SQL) y MySQL.</span></li>
+                <li class="flex items-start gap-2"><span class="text-indigo-500 mt-0.5">▸</span><span><b>Frontend &amp; Entrega:</b> Angular, TypeScript y flujos CI/CD con Docker y GitHub Actions.</span></li>
+            </ul>
+        `,
         softSkills: realSoftSkills,
         techStack: [
             {
@@ -439,7 +463,7 @@ function applyProfileContent() {
     setTimeout(() => {
         // Título, resumen y PDF de descarga
         profileTitle.innerText = data.title;
-        profileSummary.innerText = data.summary;
+        profileSummary.innerHTML = data.summary;
         if (downloadCV) {
             downloadCV.href = data.pdf;
         }
