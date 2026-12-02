@@ -92,11 +92,10 @@ const profiles = {
                 percentage: 92
             },
             {
-                title: "GaBookAutoDownloader — Failover Multi-Mirror",
-                url: "https://github.com/gtrujillovdev-cyber/GaBookAutoDownloader",
-                desc: "Servicio modular en Python con interfaz Telegram, rotación de mirrors (failover), caché <b>Redis</b> y persistencia JSON atómica.",
-                badges: ["PYTHON", "DOCKER", "REDIS", "TELEGRAM"],
-                percentage: 90
+                title: "Aglaya_MC — eCommerce en Producción",
+                desc: "Plataforma eCommerce para cliente real con <b>WooCommerce, MySQL y Nginx</b>, PWA móvil para gestión de catálogo y worker de sincronización en <b>Python</b>.",
+                badges: ["PHP", "MYSQL", "NGINX", "PYTHON"],
+                percentage: 95
             },
             {
                 title: "BtcBriefing — Automatización & APIs",
